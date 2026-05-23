@@ -1,0 +1,44 @@
+Loading data ...
+  198 bands × 10000 pixels, 4 endmembers: ['tree', 'water', 'dirt', 'road']
+
+[1/5] VCA ...
+  avg = 0.9864  ['0.994', '0.993', '0.988', '0.970']
+
+[2/5] Constrained NMF (VCA initialisation, FCLS A-step) ...
+    iter   0  loss = 3.923525
+    iter  10  loss = 3.905532
+    iter  20  loss = 3.876396
+    iter  30  loss = 3.829977
+    iter  40  loss = 3.777014
+    iter  50  loss = 3.724860
+    iter  60  loss = 3.673420
+    iter  70  loss = 3.622687
+  avg = 0.9864  ['0.994', '0.993', '0.987', '0.971']
+
+[3/5] Basic NMF ...
+  avg = 0.9021  ['0.916', '0.822', '0.965', '0.906']
+
+[4/5] ICA ...
+  avg = 0.8651  ['0.963', '0.981', '0.614', '0.903']
+
+[5/5] Kernel PCA ...
+  avg = 0.8597  ['0.886', '0.572', '0.987', '0.994']
+
+====================================================================
+Method                    Tree   Water    Dirt    Road      Avg
+--------------------------------------------------------------------
+VCA                     0.994  0.993  0.988  0.970   0.986 ✓ TARGET MET
+Constrained NMF         0.994  0.993  0.987  0.971   0.986 ✓ TARGET MET
+Basic NMF               0.916  0.822  0.965  0.906   0.902
+ICA                     0.963  0.981  0.614  0.903   0.865
+Kernel PCA              0.886  0.572  0.987  0.994   0.860
+====================================================================
+
+Generating report figures ...
+  Saved: fig1_spectra.png
+  Saved: fig2_abundance_maps.png
+  Saved: fig3_comparison_bars.png
+  Saved: fig4_reconstruction_error.png
+  Saved: fig5_dashboard.png
+
+Done. All figures saved in the current directory.
